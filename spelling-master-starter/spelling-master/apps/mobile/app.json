@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "Spelling Master",
+    "slug": "spelling-master",
+    "scheme": "spellingmaster",
+    "sdkVersion": "51.0.0",
+    "extra": {
+      "eas": {
+        "projectId": "spelling-master-local"
+      }
+    }
+  }
+}
